@@ -1,0 +1,41 @@
+{
+  "ai_provider": "ollama",
+  "ollama": {
+    "base_url": "http://localhost:11434",
+    "model": "qwen3",
+    "embedding_model": "nomic-embed-text"
+  },
+  "groq": {
+    "api_key": "",
+    "model": "llama3-8b-8192",
+    "base_url": "https://api.groq.com/openai/v1"
+  },
+  "rag": {
+    "top_k": 5,
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "temperature": 0.1,
+    "max_tokens": 2048
+  },
+  "admin": {
+    "username": "admin",
+    "password": "admin1234"
+  },
+  "upload": {
+    "max_file_size_mb": 50,
+    "allowed_extensions": [".pdf", ".docx"]
+  },
+  "chromadb": {
+    "mode": "embedded",
+    "host": "localhost",
+    "port": 8001,
+    "collection_name": "documents"
+  },
+  "database": {
+    "path": "./database/app.db"
+  },
+  "logs": {
+    "level": "INFO",
+    "path": "./logs"
+  }
+}

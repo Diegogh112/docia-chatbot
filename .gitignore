@@ -1,0 +1,38 @@
+# ── Entorno Python ────────────────────────────────────────────────
+.env
+*.pyc
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+*.pyo
+*.pyd
+
+# ── Datos generados (no versionar, se crean en runtime) ───────────
+uploads/*
+!uploads/.gitkeep
+database/*
+!database/.gitkeep
+vector_db/*
+!vector_db/.gitkeep
+logs/*
+!logs/.gitkeep
+backups/
+
+# ── Modelos sentence-transformers (se descargan automáticamente) ──
+.cache/
+models/
+
+# ── IDE ───────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Railway / Render ──────────────────────────────────────────────
+.railway/
